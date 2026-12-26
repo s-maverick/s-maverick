@@ -1,175 +1,68 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/cozy-desk.svg" width="100%" alt="A cozy desk at night: code typing itself on a monitor, a steaming mug, string lights and a sleeping cat" />
+</p>
 
-# 👋 Hey, I'm Sangam Patil
+<h1 align="center">hey, I'm Sangam 👋</h1>
 
-### *Applied AI Engineer · Forward Deployed Engineer · Researcher*
+<p align="center"><i>I build things that actually ship.</i></p>
 
-**I build RAG systems, LLM agents and evaluation pipelines that actually ship.**
+Pull up a chair. I work with language models: search that has to cite its sources, agents that can use real tools, and the tests that tell me when either one is making things up.
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-sangampatil.com-blue?style=for-the-badge)](https://sangampatil.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asangampatil/)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=-2fwlMQAAAAJ&hl=en)
-[![Email](https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@sangampatil.com)
-[![Calendly](https://img.shields.io/badge/Calendly-Book_a_Call-006BFF?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/asangampatil/30min)
+I like messy data, ugly first versions, and prototypes that go from idea to deploy before the coffee gets cold.
 
-</div>
+### 🪴 by day
 
----
+I'm an applied AI engineer. A few things I've built at work, minus the jargon:
 
-## 🧠 About Me
+- **An early warning for slipping projects.** It reads team chats, code activity and docs through custom MCP servers, and speaks up before the deadline does.
+- **An agent that customers talk to.** It books meetings, looks up products and answers insurance questions. I took it from nothing to production with LangGraph.
+- **A lookup buddy for advisors.** Ask it a policy question mid-call and it finds the answer in the actual documents, so nobody has to say "let me call you back."
+- **The seatbelts.** Guardrails, access controls and evals on every update, so I catch the bad answers before a customer does.
 
-I work where models meet the people who use them.
+Before this I was a forward deployed engineer, which mostly meant sitting with clients until I understood the real problem, then building the thing that fixed it.
 
-I'm an **Applied AI Engineer at CSAA (AAA Insurance Group)**, where I build retrieval-augmented chatbots, evaluation workflows and MCP tooling over internal knowledge. Before that, I was a **Forward Deployed Engineer at Phoenix Tech Hub**, turning client requirements into LLM proofs-of-concept and production Python services.
+<p align="center"><img src="./assets/lights.svg" width="100%" alt="" /></p>
 
-I hold an **M.S. in Data Science & Analytics from UMass Amherst** (GPA 3.9) and a B.S. in AI & Data Science from Vishwakarma Institute of Technology, and I've published **6 peer-reviewed papers** with IEEE, Springer and CRC Press.
+### 📚 on the shelf
 
-| | |
-|---|---|
-| 🔭 **Now** | Applied AI Engineer, CSAA |
-| ⏪ **Previously** | Forward Deployed Engineer, Phoenix Tech Hub |
-| 🎯 **Focus** | RAG, LLM evaluation, agents and MCP |
-| 📍 **Based in** | Amherst, MA (ET) |
+<p align="center">
+  <img src="./assets/bookshelf.svg" width="100%" alt="A bookshelf with a book for each project, a plant, a radio and a cat" />
+</p>
 
-**How I work**
-1. **Models don't matter. Decisions do.** The work is real when a stakeholder changes their mind because of something I built.
+**[resume-rag](https://github.com/s-maverick/resume-rag)** · Hand it a job description and it digs through a pile of resumes for actual evidence, then shows you where each claim came from.<br/>
+<sub>Python · Gemini · Supabase pgvector</sub>
+
+**[ai-shock](https://github.com/s-maverick/ai-shock)** · Where does AI exposure show up in people's paychecks? County-level US wage data from 2013 to 2024, one big map, and a lot of regressions.<br/>
+<sub>Python · panel data</sub>
+
+**[the-tip-off](https://github.com/s-maverick/the-tip-off)** · I ran an experiment with 220 people to see if a server's gender changes the tip. As far as I could tell, it doesn't. Being wrong turned out to be the interesting part.<br/>
+<sub>R · survey experiment</sub>
+
+**[domain-alpaca](https://github.com/s-maverick/domain-alpaca-main)** · Teaching Mistral-7B to speak biomedicine, partly with homework it wrote for itself.<br/>
+<sub>QLoRA · synthetic data</sub>
+
+**[superpredict](https://github.com/s-maverick/superconduct-temperature)** · Guessing how cold a material has to get before it superconducts. The tree models beat my neural net, and I've made peace with that.<br/>
+<sub>Jupyter · ensemble models</sub>
+
+**[e2e-ai-onboarding](https://github.com/s-maverick/e2e-ai-onboarding)** · A hiring pipeline prototype that runs from the job post to the first-day Slack hello. A few integrations are mocked. The lock that stops double-booked interviews isn't.<br/>
+<sub>Next.js · FastAPI · Supabase</sub>
+
+<p align="center"><img src="./assets/lights.svg" width="100%" alt="" /></p>
+
+### 🏠 house rules
+
+1. **Models don't matter, decisions do.** Until someone changes their mind because of it, it's a notebook.
 2. **Ship ugly, iterate loud.** v0 by Friday beats v1 by quarter-end.
 3. **The dataset is the moat.** Anyone can prompt an LLM. Fewer people can clean, label and structure what it learns from.
 
----
+### ⌨️ within arm's reach
 
-## 📊 By the Numbers
+<kbd>Python</kbd> <kbd>TypeScript</kbd> <kbd>SQL</kbd> <kbd>R</kbd> <kbd>PyTorch</kbd> <kbd>Hugging Face</kbd> <kbd>LangChain</kbd> <kbd>LangGraph</kbd> <kbd>MCP</kbd> <kbd>Qdrant</kbd> <kbd>pgvector</kbd> <kbd>FastAPI</kbd> <kbd>Next.js</kbd> <kbd>Supabase</kbd> <kbd>AWS</kbd> <kbd>Docker</kbd> <kbd>n8n</kbd>
 
-| **+25%** | **55%** | **45%** | **3+** |
-|:---:|:---:|:---:|:---:|
-| retrieval accuracy | faster retrieval | lower LLM cost | years shipping AI |
-| *on a held-out eval set* | *Qdrant migration + chunking* | *request-based model routing* | *insurance, finance, client work* |
+### ☕ come say hi
 
----
+Want to talk about RAG, agents, or something odd you found in a dataset? [Grab a virtual coffee](https://calendly.com/asangampatil/30min) or [send me an email](mailto:hello@sangampatil.com).
 
-## 💼 Experience
+I'm also on [LinkedIn](https://www.linkedin.com/in/asangampatil/), and my papers live on [Google Scholar](https://scholar.google.com/citations?user=-2fwlMQAAAAJ&hl=en). The formal version of me is at [sangampatil.com](https://sangampatil.com/).
 
-- 🛡️ **Applied AI Engineer** @ CSAA – AAA Insurance Group, MA *(May 2025 – Present)*
-  - Built a RAG chatbot with Python, LangChain and LLM APIs that answers from internal documents and knowledge sources. Retrieval accuracy rose **25%** on a held-out eval set.
-  - Migrated retrieval to **Qdrant** and refined document chunking, cutting retrieval time by **55%**.
-  - Added request-based model routing that cut API cost by **45%** with no measurable quality loss.
-  - Built evaluation workflows (test sets, retrieval metrics, answer-quality checks) that gate every release, and integrated **Model Context Protocol (MCP)** for external tool use.
-  - Added retrieval checks and API access controls to reduce unsupported answers and protect sensitive data.
-
-- 🔥 **Forward Deployed Engineer** @ Phoenix Tech Hub, Pune *(Jan 2023 – Aug 2024)*
-  - Turned client requirements into Python services and FastAPI REST endpoints that automated manual workflows.
-  - Built LLM proofs-of-concept for enterprise document analysis and question answering, including retrieval-based QA with embeddings and vector search.
-  - Built Python/SQL data-processing workflows to consolidate multiple sources, and reusable utility and config modules shared across 5+ service components.
-  - Presented solution designs and trade-offs to clients, and scoped acceptance criteria and phased delivery plans.
-
-- 🎓 **Graduate Research & Teaching Assistant** @ UMass Amherst *(Feb 2025 – May 2026)*
-  - Led teaching sessions on LLMs, statistics and research design for 200+ students.
-  - Ran regression and hypothesis testing, and designed survey experiments (N=500+) for causal inference.
-
-- 📈 **Machine Learning Engineer** @ RacksonsIT Developers, Pune *(Oct 2022 – Mar 2023)*
-  - Applied Modern Portfolio Theory to 250M+ financial records to produce risk-optimized asset recommendations, served in real time on Node.js and AWS.
-
----
-
-## 📁 Featured Projects
-
-| Project | What it does | Highlights |
-|---|---|---|
-| [**Resume RAG**](https://github.com/s-maverick/resume-rag) | Evidence-grounded job-matching agent that only claims a skill when it can cite the resume. Uses Gemini embeddings and Supabase pgvector (HNSW) behind FastAPI | **Up to 85%** fewer false-positive matches |
-| [**Domain-Alpaca**](https://github.com/s-maverick/domain-alpaca-main) | LoRA/QLoRA pipelines that adapt LLMs to narrow scientific domains with runtime-swappable adapters | BLEU 24.38 · ROUGE-L 0.334 · BERTScore F1 0.887 |
-| [**AI-Powered Candidate Onboarding**](https://github.com/s-maverick/e2e-ai-onboarding) | 6-phase AI hiring pipeline (Next.js, FastAPI, Supabase, Gemini Pro) with transactional calendar locks | 0 booking conflicts |
-| **Multi-Turn Conversational Agent** | LangChain memory agent that keeps context across 15+ turn conversations | −28% re-clarification · 91% context retention |
-| **PromptOS** | Prompt orchestration platform in n8n for enterprise LLM workflows | 24–35% lower token use |
-| [**SuperPredict**](https://github.com/s-maverick/superconduct-temperature) | Predicts superconducting critical temperatures across 21k+ materials | R² 0.929 |
-
-👉 More on [sangampatil.com](https://sangampatil.com/)
-
----
-
-## 📚 Publications
-
-- [**Face Emotion Detection from Facial Expression Using OpenCV**](https://link.springer.com/chapter/10.1007/978-981-95-0148-9_18) · *Springer, LNEE* (first author)
-- [**Wildfire Smoke Detection Using Faster R-CNN**](https://link.springer.com/chapter/10.1007/978-981-99-8398-8_10) · *Springer, Algorithms for Intelligent Systems*
-- [**Smart Contract Vulnerability Detection Using NLP**](https://ieeexplore.ieee.org/abstract/document/10420108) · *IEEE ICRASET 2023*
-- [**CryptoTrace: Tracking Cryptocurrency Transactions with Blockchain Technology**](https://www.taylorfrancis.com/chapters/edit/10.1201/9781003430421-17/cryptotrace-tracking-cryptocurrency-transactions-blockchain-technology-kuldeep-vayadande-sangam-patil-sayee-chauhan-tanuj-baware-rohit-gurav-sameer-naik) · *CRC Press*
-- [**Powering Progress: A Hospital's Journey towards Renewable Energy**](https://doi.org/10.1051/e3sconf/202345502022) · *E3S Web of Conferences*
-- [**Blockchain-Based Land Record System**](https://doi.org/10.1051/itmconf/20225001006) · *ITM Web of Conferences*
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-
-**LLMs, Agents & RAG**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-000000?style=flat&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
-
-**ML / Deep Learning**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![Weights & Biases](https://img.shields.io/badge/Weights_&_Biases-FFBE00?style=flat&logo=weightsandbiases&logoColor=black)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat&logo=spacy&logoColor=white)
-
-**Vector DBs & Data**
-
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat&logo=qdrant&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL_+_pgvector-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
-
-**Backend & Cloud**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-
----
-
-## 🎓 Education
-
-- **M.S. in Data Science & Analytics**, University of Massachusetts Amherst *(2024 – 2026)* · GPA 3.9/4.0
-- **B.S. in Artificial Intelligence & Data Science**, Vishwakarma Institute of Technology, Pune *(2020 – 2024)* · CGPA 9.2/10
-- **Diploma in Computer Science & Engineering**, Sharad Institute of Technology *(2018 – 2020)*
-
----
-
-## 📬 Let's Connect
-
-I'm always open to interesting AI problems, research collaborations, or a good conversation about RAG and agents.
-
-📧 [hello@sangampatil.com](mailto:hello@sangampatil.com)
-📅 [Book a 30-min call](https://calendly.com/asangampatil/30min)
-💼 [LinkedIn](https://www.linkedin.com/in/asangampatil/)
-🌐 [sangampatil.com](https://sangampatil.com/)
-
----
-
-<div align="center">
-
-**WORK HARD DREAM BIG.** 🚀
-
-*© 2026 Sangam Patil · All Rights Reserved*
-
-</div>
+<p align="center"><sub><code>// work hard, dream big, feed the cat</code></sub></p>

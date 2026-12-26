@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="t d">
+  <title id="t">A bookshelf of s-maverick's projects</title>
+  <desc id="d">Books titled resume-rag, ai-shock, the-tip-off, domain-alpaca, superpredict and e2e-ai-onboarding, next to a plant, a cat with a swinging tail, a small radio and a sign that says ship ugly, iterate loud.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2040"/><stop offset="1" stop-color="#46304f"/>
+    </linearGradient>
+    <radialGradient id="warm">
+      <stop offset="0" stop-color="#ffc872" stop-opacity=".5"/><stop offset=".5" stop-color="#ff9f55" stop-opacity=".18"/><stop offset="1" stop-color="#ff9f55" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1200" height="380" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .spine{font:700 20px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#2a1f3a;text-anchor:middle;dominant-baseline:central}
+    .sign{font:700 19px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#5b3327;text-anchor:middle}
+    .note{font:26px Georgia,serif;fill:#ffc872;opacity:.7;animation:note 5s ease-in-out infinite}
+    .box{transform-box:fill-box}
+    .glow{animation:glow 5s ease-in-out infinite}
+    .leaf{transform-origin:50% 100%;animation:sway 7s ease-in-out infinite}
+    .eye{transform-origin:50% 50%;animation:blink 6s ease-in-out infinite}
+    .tail{transform-origin:0 0;animation:tail 5s ease-in-out infinite}
+    .d2{animation-delay:-2.5s}
+    @keyframes glow{50%{opacity:.7}}
+    @keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(3deg)}}
+    @keyframes blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+    @keyframes tail{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(9deg)}}
+    @keyframes note{0%{transform:translate(0,10px);opacity:0}40%{opacity:.8}100%{transform:translate(14px,-34px);opacity:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="380" fill="url(#wall)"/>
+    <circle class="glow" cx="930" cy="200" r="300" fill="url(#warm)"/>
+
+    <!-- brackets and board -->
+    <path d="M170 314v34q0 8 8 0l26-34zM1030 314v34q0 8-8 0l-26-34z" fill="#6a3f2d"/>
+    <rect x="60" y="300" width="1080" height="16" rx="5" fill="#94613f"/><rect x="60" y="300" width="1080" height="4" rx="2" fill="#c08257"/>
+
+    <!-- books -->
+    <g>
+      <rect x="110" y="85" width="68" height="215" rx="4" fill="#8fd0c4"/><path d="M110 101h68M110 284h68" stroke="#2a1f3a" stroke-opacity=".3" stroke-width="4"/>
+      <text class="spine" transform="translate(144 192) rotate(-90)">resume-rag</text>
+      <rect x="182" y="110" width="60" height="190" rx="4" fill="#f29bb2"/><path d="M182 126h60M182 284h60" stroke="#2a1f3a" stroke-opacity=".3" stroke-width="4"/>
+      <text class="spine" transform="translate(212 205) rotate(-90)">ai-shock</text>
+      <rect x="246" y="65" width="72" height="235" rx="4" fill="#ffc872"/><path d="M246 81h72M246 284h72" stroke="#2a1f3a" stroke-opacity=".3" stroke-width="4"/>
+      <text class="spine" transform="translate(282 182) rotate(-90)">the-tip-off</text>
+
+      <rect x="470" y="60" width="70" height="240" rx="4" fill="#a9a3ec"/><path d="M470 76h70M470 284h70" stroke="#2a1f3a" stroke-opacity=".3" stroke-width="4"/>
+      <text class="spine" transform="translate(505 180) rotate(-90)">domain-alpaca</text>
+      <rect x="544" y="95" width="62" height="205" rx="4" fill="#ee9278"/><path d="M544 111h62M544 284h62" stroke="#2a1f3a" stroke-opacity=".3" stroke-width="4"/>
+      <text class="spine" transform="translate(575 198) rotate(-90)">superpredict</text>
+      <rect x="610" y="44" width="74" height="256" rx="4" fill="#efe0c9"/><path d="M610 60h74M610 284h74" stroke="#2a1f3a" stroke-opacity=".3" stroke-width="4"/>
+      <text class="spine" transform="translate(647 172) rotate(-90)">e2e-ai-onboarding</text>
+    </g>
+
+    <!-- plant -->
+    <g class="leaf box" fill="#6fae86"><path d="M394 246q-52-12-54-60 50 10 54 60zM394 246q52-12 54-60-50 10-54 60zM394 246q-24-46 0-88 24 42 0 88z"/></g>
+    <path d="M362 244h64l-9 56h-46z" fill="#d9775f"/><path d="M365 261h58l-2 10h-54z" fill="#efe0c9"/>
+
+    <!-- cat -->
+    <g>
+      <path d="M750 300q-6-72 50-88 56 16 50 88z" fill="#e39a5c"/>
+      <ellipse cx="800" cy="268" rx="20" ry="28" fill="#f6cfa0"/>
+      <path d="M758 262l14 4M755 280l14 2M842 262l-14 4M845 280l-14 2" stroke="#c97a45" stroke-width="5" stroke-linecap="round"/>
+      <path d="M768 176l2-40 30 22zM832 176l-2-40-30 22z" fill="#e39a5c"/><path d="M776 164l1-15 12 9zM824 164l-1-15-12 9z" fill="#f29bb2"/>
+      <ellipse cx="800" cy="190" rx="39" ry="35" fill="#e9a66b"/>
+      <path d="M800 158v13M789 160l2 9M811 160l-2 9" stroke="#c97a45" stroke-width="4" stroke-linecap="round"/>
+      <g class="eye box" fill="#2a1f3a"><ellipse cx="785" cy="190" rx="6" ry="8"/><ellipse cx="815" cy="190" rx="6" ry="8"/><circle cx="787" cy="187" r="2" fill="#fff"/><circle cx="817" cy="187" r="2" fill="#fff"/></g>
+      <path d="M796 201h8l-4 5z" fill="#d9626f"/><path d="M800 206q-4 7-10 4M800 206q4 7 10 4" fill="none" stroke="#5b3327" stroke-width="2" stroke-linecap="round"/>
+      <path d="M764 198l-20-4M764 205l-20 3M836 198l20-4M836 205l20 3" stroke="#f6cfa0" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+      <ellipse cx="786" cy="298" rx="13" ry="7" fill="#f6cfa0"/><ellipse cx="814" cy="298" rx="13" ry="7" fill="#f6cfa0"/>
+      <path class="tail box" d="M842 294q36 0 32 34t18 34" fill="none" stroke="#c97a45" stroke-width="13" stroke-linecap="round"/>
+    </g>
+
+    <!-- sign -->
+    <path d="M960 72l64-38 64 38" fill="none" stroke="#c88c5a" stroke-width="3"/><circle cx="1024" cy="34" r="5" fill="#ffc872"/>
+    <rect x="922" y="70" width="204" height="82" rx="8" fill="#c88c5a"/><rect x="930" y="78" width="188" height="66" rx="4" fill="#fbeed6"/>
+    <text class="sign" x="1024" y="106">ship ugly,</text><text class="sign" x="1024" y="130">iterate loud.</text>
+
+    <!-- radio -->
+    <path d="M1062 224l34-42" stroke="#e0b26a" stroke-width="4" stroke-linecap="round"/>
+    <rect x="944" y="222" width="150" height="78" rx="14" fill="#5f9d78"/><rect x="954" y="232" width="130" height="58" rx="8" fill="#efe0c9"/>
+    <circle cx="984" cy="261" r="21" fill="#5b3327"/><circle cx="984" cy="261" r="12" fill="#7d523c"/><circle cx="984" cy="261" r="4" fill="#ffc872"/>
+    <rect x="1016" y="242" width="58" height="16" rx="3" fill="#ffc872"/><path d="M1042 242v16" stroke="#d9626f" stroke-width="3"/>
+    <circle cx="1027" cy="275" r="7" fill="#d9775f"/><circle cx="1062" cy="275" r="7" fill="#d9775f"/>
+    <text class="note" x="938" y="208">♪</text><text class="note d2" x="980" y="200">♫</text>
+  </g>
+</svg>
